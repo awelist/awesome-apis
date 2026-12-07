@@ -103,6 +103,7 @@
 - [REST Countries API](https://restcountries.com/) – Country metadata for travel, education, and geographic applications.
 - [defend.network CVE API](https://defend.network/api/) – Public API for CVE data, including CVSS, EPSS, and CISA KEV exploitation status.
 - [Public APIs List](https://github.com/public-apis/public-apis) – Curated list of free APIs in multiple categories.
+- [OPENVINE](https://openvine.vercel.app) – Registry of 1,311 verified free public APIs that need no key, checked one by one and re-checked weekly.
 
 ## Monitoring, Testing & Security Tools
 
