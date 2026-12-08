@@ -74,6 +74,7 @@
 - [Coinbase Commerce](https://commerce.coinbase.com/) – API for accepting cryptocurrency payments.
 - [Ramp API](https://docs.ramp.com/) – Corporate spend management API for finance automation.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API for global stocks, ETFs, fundamentals, macro series, crypto and FX.
+- [IMBA Wallet Agent API](https://api-docs.imbawallet.com/) – Ed25519-authenticated REST API and open-source MCP server for programmatic virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards funded with USDT/TON/BTC.
 
 ## Communication & Messaging APIs
 
