@@ -112,6 +112,7 @@
 - [Kong Gateway](https://konghq.com/) – API gateway for routing, authentication, and service discovery.
 - [Tyk API Gateway](https://tyk.io/) – Open-source API gateway with analytics and lifecycle management.
 - [Nginx API Gateway](https://www.nginx.com/) – High-performance gateway for API load balancing and security.
+- [OLEG x402 Tools](https://x402.fored.id/) – Pay-per-call HTTP 402 (Base USDC) security, DNS/TLS, and supply-chain verification APIs with an MCP server.
 
 ## Learning Resources
 
