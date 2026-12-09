@@ -106,6 +106,7 @@
 
 ## Monitoring, Testing & Security Tools
 
+- [OLEG x402 Audit Tools](https://x402.fored.id) - HTTP 402 (Base USDC) pay-per-call security & verification APIs (DNS/TLS, headers, CORS/CSP, JWT, OSV CVEs, IaC/MCP/Solidity) with zero API keys and Streamable HTTP MCP support.
 - [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) – Official security guidance for API risk categories.
 - [API Fortress](https://apifortress.com/) – API monitoring and automated QA for enterprise workflows.
 - [Hoppscotch](https://hoppscotch.io/) – Lightweight open-source API testing client.
