@@ -55,6 +55,7 @@
 - [Hugging Face Inference API](https://huggingface.co/inference-api) – Hosted inference for thousands of ML models.
 - [Replicate API](https://replicate.com/) – Cloud API for running open-source ML models at scale.
 - [AssemblyAI](https://www.assemblyai.com/) – Speech-to-text API with summarization, sentiment, and topic extraction.
+- [Vidmoat API](https://developer.vidmoat.com/developer) – REST API and remote MCP server for importing footage, editing a multi-track timeline and rendering MP4s on a hosted AI video editor.
 
 ## Mapping, Geospatial & Location APIs
 
