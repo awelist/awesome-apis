@@ -103,6 +103,7 @@
 - [REST Countries API](https://restcountries.com/) – Country metadata for travel, education, and geographic applications.
 - [defend.network CVE API](https://defend.network/api/) – Public API for CVE data, including CVSS, EPSS, and CISA KEV exploitation status.
 - [Public APIs List](https://github.com/public-apis/public-apis) – Curated list of free APIs in multiple categories.
+- [Jobicy](https://jobicy.com/jobs-rss-feed) – Free remote jobs API with salary ranges; no API key required.
 
 ## Monitoring, Testing & Security Tools
 
