@@ -55,6 +55,7 @@
 - [Hugging Face Inference API](https://huggingface.co/inference-api) – Hosted inference for thousands of ML models.
 - [Replicate API](https://replicate.com/) – Cloud API for running open-source ML models at scale.
 - [AssemblyAI](https://www.assemblyai.com/) – Speech-to-text API with summarization, sentiment, and topic extraction.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) – MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 
 ## Mapping, Geospatial & Location APIs
 
