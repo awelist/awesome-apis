@@ -124,6 +124,7 @@
 - [Designing APIs with OpenAPI](https://swagger.io/resources/articles/documenting-apis-with-swagger/) – Practical guide for designing maintainable APIs.
 - [JSON Large Numbers and Safe Integers (BestJSON)](https://bestjson.com/learn/json-large-numbers) – Explains JavaScript precision loss in JSON API identifiers and when to use strings or arbitrary-precision handling.
 - [RESTful API Design Patterns](https://restfulapi.net/) – Concepts and patterns for building scalable REST services.
+- [X API Pagination and Retry Handling (XFeedAPI)](https://xfeedapi.com/docs/x-api-rate-limits-pagination-and-payg-cost) – Offline TypeScript example showing how to retry a rate-limited page, deduplicate results, and tell a complete scan from a partial one.
 - [gRPC Best Practices](https://grpc.io/docs/) – Guidance for high-performance service architectures.
 
 ### Courses
