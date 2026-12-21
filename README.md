@@ -95,6 +95,7 @@
 
 ## Open Data & Public APIs
 
+- [B2B Influencers API](https://b2binfluencer.marketing/for-agents/) – Search creator profiles, newsletters and podcasts by topic and look up past sponsor mentions.
 - [NASA APIs](https://api.nasa.gov/) – Public data and imagery for space exploration and research.
 - [NOAA API](https://www.noaa.gov/data) – Weather, climate, and environmental datasets via API.
 - [UN Data API](https://unstats.un.org/unsd/) – Global demographic, economic, and development data.
