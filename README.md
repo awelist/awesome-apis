@@ -103,6 +103,7 @@
 - [REST Countries API](https://restcountries.com/) – Country metadata for travel, education, and geographic applications.
 - [defend.network CVE API](https://defend.network/api/) – Public API for CVE data, including CVSS, EPSS, and CISA KEV exploitation status.
 - [Public APIs List](https://github.com/public-apis/public-apis) – Curated list of free APIs in multiple categories.
+- [AI K-Stock Data](https://aikstockdata.com) – Korean equity data API and remote MCP server: T+1 confirmed closing prices for KOSPI, KOSDAQ and KONEX listings, DART disclosures with receipt time, and earnings. No API key required.
 
 ## Monitoring, Testing & Security Tools
 
