@@ -103,6 +103,7 @@
 - [REST Countries API](https://restcountries.com/) – Country metadata for travel, education, and geographic applications.
 - [defend.network CVE API](https://defend.network/api/) – Public API for CVE data, including CVSS, EPSS, and CISA KEV exploitation status.
 - [Public APIs List](https://github.com/public-apis/public-apis) – Curated list of free APIs in multiple categories.
+- [getByte](https://getbyte.co/apis) – Brazilian REST APIs for CPF, CNPJ and company partners, vehicle plate and FIPE, credit restrictions, professional registries, IP risk and card BIN, prepaid per request.
 
 ## Monitoring, Testing & Security Tools
 
