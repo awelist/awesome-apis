@@ -74,6 +74,7 @@
 - [Coinbase Commerce](https://commerce.coinbase.com/) – API for accepting cryptocurrency payments.
 - [Ramp API](https://docs.ramp.com/) – Corporate spend management API for finance automation.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API for global stocks, ETFs, fundamentals, macro series, crypto and FX.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) – Free live crypto news API with an RSS feed and a keyless, read-only MCP server.
 
 ## Communication & Messaging APIs
 
