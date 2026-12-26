@@ -55,6 +55,7 @@
 - [Hugging Face Inference API](https://huggingface.co/inference-api) – Hosted inference for thousands of ML models.
 - [Replicate API](https://replicate.com/) – Cloud API for running open-source ML models at scale.
 - [AssemblyAI](https://www.assemblyai.com/) – Speech-to-text API with summarization, sentiment, and topic extraction.
+- [AI Fusion One](https://theaiworldnetwork.com) – Pay-per-call data, verification and public-data API and remote MCP server for AI agents.
 
 ## Mapping, Geospatial & Location APIs
 
