@@ -92,6 +92,7 @@
 - [TikTok API](https://developers.tiktok.com/) – API for video posting, analytics, and audience insights.
 - [YouTube Data API](https://developers.google.com/youtube/v3) – API for video metadata, channels, playlists, and analytics.
 - [Reddit API](https://www.reddit.com/dev/api/) – Access to posts, comments, subreddits, and user interactions.
+- [LinkedCamp API](https://docs.linkedcamp.com/api-v2/overview) – API for LinkedIn and email outreach campaigns, leads, inbox replies, and analytics.
 - [LinkedIn API](https://learn.microsoft.com/linkedin/) – API for profiles, jobs, ads, content, and analytics.
 
 ## Open Data & Public APIs
