@@ -47,6 +47,7 @@
 
 ## AI & Machine Learning APIs
 
+- [Ace Data Cloud Seedance API](https://docs.acedata.cloud/en/guides/seedance/seedance_videos) – Text- and reference-guided video generation with asynchronous task IDs.
 - [OpenAI API](https://platform.openai.com/) – API for GPT models, embeddings, assistants, and multimodal intelligence.
 - [Anthropic Claude API](https://www.anthropic.com/api) – API for Claude models supporting natural language reasoning and analysis.
 - [Google Vertex AI](https://cloud.google.com/vertex-ai) – Unified ML platform offering training, prediction, and generative AI.
