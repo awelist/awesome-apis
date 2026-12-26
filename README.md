@@ -56,6 +56,8 @@
 - [Replicate API](https://replicate.com/) – Cloud API for running open-source ML models at scale.
 - [AssemblyAI](https://www.assemblyai.com/) – Speech-to-text API with summarization, sentiment, and topic extraction.
 
+- [Vooqi API](https://vooqi.xyz/) – Paid gateway for unified Claude, GPT, and Gemini access with API keys and model groups.
+
 ## Mapping, Geospatial & Location APIs
 
 - [Google Maps Platform](https://developers.google.com/maps) – Comprehensive mapping, geocoding, routing, and Places APIs.
