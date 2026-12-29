@@ -1,28 +1,29 @@
-# Awesome APIs [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome APIs
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of high-quality APIs, SDKs, developer tools, open data sources, and API design resources to help developers build powerful applications across domains including AI, finance, mapping, social media, and more.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
 
 - [Official API Design Resources](#official-api-design-resources)
-- [API Clients & Frameworks](#api-clients--frameworks)
-- [AI & Machine Learning APIs](#ai--machine-learning-apis)
-- [Mapping, Geospatial & Location APIs](#mapping-geospatial--location-apis)
-- [Payments & Fintech APIs](#payments--fintech-apis)
-- [Communication & Messaging APIs](#communication--messaging-apis)
+- [API Clients & Frameworks](#api-clients-frameworks)
+- [AI & Machine Learning APIs](#ai-machine-learning-apis)
+- [Mapping, Geospatial & Location APIs](#mapping-geospatial-location-apis)
+- [Payments & Fintech APIs](#payments-fintech-apis)
+- [Communication & Messaging APIs](#communication-messaging-apis)
 - [Social Media APIs](#social-media-apis)
-- [Open Data & Public APIs](#open-data--public-apis)
-- [Monitoring, Testing & Security Tools](#monitoring-testing--security-tools)
+- [Open Data & Public APIs](#open-data-public-apis)
+- [Monitoring, Testing & Security Tools](#monitoring-testing-security-tools)
 - [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of high-quality APIs, SDKs, developer tools, open data sources, and API design resources to help developers build powerful applications across domains including AI, finance, mapping, social media, and more.
 
 ## Official API Design Resources
 
@@ -117,17 +118,20 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [Postman Learning Center](https://learning.postman.com/) – Tutorials for designing, testing, and documenting APIs.
 - [Stripe Developers YouTube](https://www.youtube.com/c/StripeDevelopers) – API integration guides and live demos.
 - [Google Maps API Tutorials](https://developers.google.com/maps/) – Guides for geocoding, places, and navigation APIs.
 
 ### Guides
+
 - [Designing APIs with OpenAPI](https://swagger.io/resources/articles/documenting-apis-with-swagger/) – Practical guide for designing maintainable APIs.
 - [JSON Large Numbers and Safe Integers (BestJSON)](https://bestjson.com/learn/json-large-numbers) – Explains JavaScript precision loss in JSON API identifiers and when to use strings or arbitrary-precision handling.
 - [RESTful API Design Patterns](https://restfulapi.net/) – Concepts and patterns for building scalable REST services.
 - [gRPC Best Practices](https://grpc.io/docs/) – Guidance for high-performance service architectures.
 
 ### Courses
+
 - *API Design and Fundamentals* – Industry-standard training on REST and OpenAPI.
 - *GraphQL Bootcamp* – Practical course on designing GraphQL schemas and resolvers.
 - *FastAPI Mastery* – Training for building modern Python APIs.
@@ -147,4 +151,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
