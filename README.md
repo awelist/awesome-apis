@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of high-quality APIs, SDKs, developer tools, open data sources, and API design resources to help developers build powerful applications across domains including AI, finance, mapping, social media, and more.
 
@@ -105,6 +105,8 @@
 - [REST Countries API](https://restcountries.com/) – Country metadata for travel, education, and geographic applications.
 - [defend.network CVE API](https://defend.network/api/) – Public API for CVE data, including CVSS, EPSS, and CISA KEV exploitation status.
 - [Public APIs List](https://github.com/public-apis/public-apis) – Curated list of free APIs in multiple categories.
+- [Reading Marker Open Book API](https://readingmarker.com/developers) – Keyless JSON API providing book metadata, editorial ratings, age guidance, content-warning topics, and reading-list data under CC BY 4.0.
+- [Shuka Planet AI Subscription Price API](https://shukaplanet.com/developers/mcp/) – Read-only API and remote MCP server providing Chinese-market prices, historical comparisons, and source-dated data for AI subscriptions and related services.
 
 ## Monitoring, Testing & Security Tools
 
@@ -138,10 +140,10 @@
 
 ## Related Awesome Lists
 
-- [Awesome Stripe](https://github.com/brandonhimpfen/awesome-stripe)
-- [Awesome Web Development](https://github.com/brandonhimpfen/awesome-web-development)
-- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas)
-- [Awesome Cloud](https://github.com/brandonhimpfen/awesome-cloud)
+- [Awesome Stripe](https://github.com/awelist/awesome-stripe)
+- [Awesome Web Development](https://github.com/awelist/awesome-web-development)
+- [Awesome SaaS](https://github.com/awelist/awesome-saas)
+- [Awesome Cloud](https://github.com/awelist/awesome-cloud)
 
 ## Contribute
 
